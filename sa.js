@@ -17,7 +17,7 @@ export default {
     }
 
     // 2. Evita videos muy largos que saturen el bot
-    if ((q.msg || q).seconds > 15) {
+    if ((q.msg || q).seconds > 60) {
       return m.reply('⚠️ El video debe durar máximo 15 segundos.')
     }
 
